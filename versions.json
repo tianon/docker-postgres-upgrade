@@ -23,12 +23,6 @@
     "old": "15",
     "version": "15.20-1.pgdg13+1"
   },
-  "14-to-19": {
-    "from": "postgres:19-trixie",
-    "new": "19",
-    "old": "14",
-    "version": "14.25-1.pgdg13+1"
-  },
   "17-to-18": {
     "from": "postgres:18-trixie",
     "new": "18",
